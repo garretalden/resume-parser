@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS / editor cruft
+.DS_Store
+*.swp
+*.swo
+*.tmp
+*.bak
+.idea/
+.vscode/
+
+# Claude Code local settings (user-specific)
+.claude/settings.local.json
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Real candidate data — never commit. Synthetic test PDFs are explicitly allowed below.
+*.pdf
+!tests/*.pdf
+candidate_tracker_export*.xlsx
+uploads/
+resumes/
